@@ -6,9 +6,12 @@ import os
 # (270). Dentist, appointment, cavity, floss and cookie all scored 0 hits,
 # so the premise is the classic human excuse in router anatomy: a dentist
 # appointment, a cavity in the 5GHz band, antennas that need flossing.
+# v2: blame the cavity on "all your cookies" (browser cookies, also 0 hits)
+# so the owner is implicated, and cut "drilled/found" narration — the
+# diagnosis lands faster as three deadpan beats.
 LINE = (
-    "Sorry I dropped you — dentist appointment at 2:14. He drilled my "
-    "5GHz band, found a cavity, and told me to floss my antennas."
+    "Sorry — dentist at 2:14. Cavity in my 5GHz band from all your "
+    "cookies. He told me to floss my antennas."
 )
 
 
